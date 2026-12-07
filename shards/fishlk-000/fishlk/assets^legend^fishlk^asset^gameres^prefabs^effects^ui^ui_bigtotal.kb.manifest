@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 3587596148
+CRC: 2040790483
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 96da47ef0d9e7cb67ee4cf5eae8680b3
+    Hash: cc05603dd233856e26cc341a4e30bff8
   TypeTreeHash:
     serializedVersion: 2
-    Hash: cffac7e0e4dbd5b5fb742b44ff395c30
+    Hash: 82ead398942d1713399d4358ea9a6ab9
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 96da47ef0d9e7cb67ee4cf5eae8680b3
+    Hash: cc05603dd233856e26cc341a4e30bff8
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -36,8 +36,6 @@ ClassTypes:
   Script: {fileID: 11500000, guid: 0b4eb3a400afab046abb8471a9d746d6, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: ae942c9068183dc40a9d01f648273726, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 4d0c51bb0b6e93049af5e88f93826e3b, type: 3}
 - Class: 115
   Script: {instanceID: 0}
 SerializeReferenceClassIdentifiers:
@@ -49,8 +47,6 @@ SerializeReferenceClassIdentifiers:
   ClassName: BMSymbol
 - AssemblyName: Assembly-CSharp
   ClassName: UIRect/AnchorPoint
-- AssemblyName: Assembly-CSharp
-  ClassName: UISpriteData
 Assets:
 - Assets/Legend/FishLK/Asset/GameRes/Prefabs/Effects/ui/UI_BigTotal.prefab
 Dependencies: []
