@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3272336606
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3daf133652975285526edbf0cd4974fa
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 3daf133652975285526edbf0cd4974fa
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Legend/Fruits/Asset/GameRes/Original/AssetBundle/Fruits/Images/Bonus/WinCoin02.mat
+Dependencies:
+- /Users/wb/Documents/super-cloud/g/88Fish/BuildOutput/release-2026-12-07-2.0.0.52/resources/u2022/JuXiangWan_IOS/2.0.0.52/fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf2.kb
