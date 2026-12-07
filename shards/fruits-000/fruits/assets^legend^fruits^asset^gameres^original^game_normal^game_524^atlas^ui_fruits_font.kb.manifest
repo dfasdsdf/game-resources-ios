@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 2127228515
+CRC: 1673954424
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 358bd89802bbfb346e9a576ca6bc2104
+    Hash: 8c8abdb170ae122f46c38971b7d63342
   TypeTreeHash:
     serializedVersion: 2
     Hash: 295169abb5d439586f2d77e475c49e5c
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 358bd89802bbfb346e9a576ca6bc2104
+    Hash: 8c8abdb170ae122f46c38971b7d63342
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -33,6 +33,4 @@ Assets:
 - Assets/Legend/Fruits/Asset/GameRes/Original/Game_Normal/Game_524/Atlas/UI_Fruits_Font.mat
 - Assets/Legend/Fruits/Asset/GameRes/Original/Game_Normal/Game_524/Atlas/UI_Fruits_Font.prefab
 - Assets/Legend/Fruits/Asset/GameRes/Original/Game_Normal/Game_524/Atlas/UI_Fruits_Font.png
-Dependencies:
-- /Users/wb/Documents/super-cloud/g/88Fish/BuildOutput/fqzs-2026-10-14/resources/u2022/JuXiangWan_IOS/fqzs-20261014/fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit
-  - transparent colored.kb
+Dependencies: []

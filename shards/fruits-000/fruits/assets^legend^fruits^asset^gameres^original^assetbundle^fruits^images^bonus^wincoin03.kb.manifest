@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 897124651
+CRC: 3266709924
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 733483caf7d0b99dea5d482bb2e9f3ab
+    Hash: b3589b41ccc126fcb0bdc6f27dc2e82d
   TypeTreeHash:
     serializedVersion: 2
     Hash: b30fce1a9ad74efb72be6c308c56e365
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 733483caf7d0b99dea5d482bb2e9f3ab
+    Hash: b3589b41ccc126fcb0bdc6f27dc2e82d
 HashAppended: 0
 ClassTypes:
 - Class: 21
@@ -22,6 +22,4 @@ SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/Legend/Fruits/Asset/GameRes/Original/AssetBundle/Fruits/Images/Bonus/WinCoin03.mat
 Dependencies:
-- /Users/wb/Documents/super-cloud/g/88Fish/BuildOutput/fqzs-2026-10-14/resources/u2022/JuXiangWan_IOS/fqzs-20261014/fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf2.kb
-- /Users/wb/Documents/super-cloud/g/88Fish/BuildOutput/fqzs-2026-10-14/resources/u2022/JuXiangWan_IOS/fqzs-20261014/fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit
-  - transparent colored legacy.kb
+- /Users/wb/Documents/super-cloud/g/88Fish/BuildOutput/release-2026-12-07-2.0.0.52/resources/u2022/JuXiangWan_IOS/2.0.0.52/fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf2.kb
