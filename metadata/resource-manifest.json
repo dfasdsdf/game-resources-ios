@@ -1,7 +1,7 @@
 {
     "generation": "u2022",
     "platform": "JuXiangWan_IOS",
-    "version": "2.0.0.19",
+    "version": "2.0.0.52",
     "bundles": [
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^audios^1.kb",
@@ -2049,65 +2049,65 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^buffer^202.kb",
-            "hash": "0073ebc9d741adc00a141c14c5673a11",
-            "crc": 2618721285,
-            "size": 842659,
+            "hash": "8344df43f8ef7b6baa208f03a0c98d5e",
+            "crc": 2358172028,
+            "size": 842168,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^buffer^203.kb",
-            "hash": "9b04d8903ccfe963b2455588f20b255a",
-            "crc": 3046314702,
-            "size": 842523,
+            "hash": "4f8a08100f57e15417aad2d3f544a161",
+            "crc": 2773611088,
+            "size": 842037,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^buffer^204.kb",
-            "hash": "1a788837160304ff264cb2ea7335b438",
-            "crc": 80227063,
-            "size": 842690,
+            "hash": "0c072da1fc8b3c3a68121b39a1aa175e",
+            "crc": 1116687633,
+            "size": 842200,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^buffer^205.kb",
-            "hash": "0dc63ef76ca5a21d3bcbd1089a903bcf",
-            "crc": 2486030180,
-            "size": 842714,
+            "hash": "beb880ba8f33dd630f5e1c27b60faa15",
+            "crc": 2949960400,
+            "size": 842217,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^buffer^206.kb",
-            "hash": "a3b7d2e5aad929d1d090b8849dec18dc",
-            "crc": 904822135,
-            "size": 842439,
+            "hash": "539b14741731df72dd52df0a6a845be0",
+            "crc": 2428299028,
+            "size": 841948,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^buffer^213.kb",
-            "hash": "0d7d91948e629c86c53a5655f2a31da4",
-            "crc": 2714730030,
-            "size": 733098,
+            "hash": "88c329380b793b72823f8408b47919ce",
+            "crc": 3617288247,
+            "size": 733007,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^buffer^215.kb",
-            "hash": "06ae81ab3610e023c089b404fdbcd71f",
-            "crc": 1044835955,
-            "size": 732728,
+            "hash": "6406dfc7ece182d77d3000e59b9b7a41",
+            "crc": 2674157821,
+            "size": 732684,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^buffer^216.kb",
-            "hash": "2ef60de13814e53e8ccbb013b2b3e8fc",
-            "crc": 3027496515,
-            "size": 747402,
+            "hash": "1147b8b3e29580df30a533b317ef79b5",
+            "crc": 1989177771,
+            "size": 746645,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^buffer^217.kb",
-            "hash": "9063ef923cf0eb8102fb3126516f8125",
-            "crc": 526481522,
-            "size": 212467,
+            "hash": "304c2e7bd58e4815058864f594200e7c",
+            "crc": 1780325342,
+            "size": 211830,
             "dependencies": []
         },
         {
@@ -2189,30 +2189,30 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^combo^1000.kb",
-            "hash": "add7d1e78867ea4910eef71e3435a643",
-            "crc": 1956152216,
-            "size": 154335,
+            "hash": "91a04a2d6244034d64b25f4407b3deb6",
+            "crc": 369225162,
+            "size": 153843,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^combo^1001.kb",
-            "hash": "db3ae5dfada53ff1c6c5332bd96abb9d",
-            "crc": 711868769,
-            "size": 101178,
+            "hash": "cf64faafcce612bb0eb0e73d32cb0e85",
+            "crc": 3740533329,
+            "size": 100860,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^combo^1002.kb",
-            "hash": "c4f0eaa80df4e019f22b27eedc8b1cb6",
-            "crc": 2658787770,
-            "size": 100815,
+            "hash": "44db1815d03b2167888d347cc820f31d",
+            "crc": 3304546662,
+            "size": 100501,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^combo^1003.kb",
-            "hash": "0022324c4cbf2ebea546d5d84a78892e",
-            "crc": 217673796,
-            "size": 101130,
+            "hash": "c56ba174360f5c0f90ff24a750137997",
+            "crc": 3225016107,
+            "size": 100820,
             "dependencies": []
         },
         {
@@ -2238,9 +2238,9 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ef_bombdie_1.kb",
-            "hash": "ffe0731f847345f906030822766c71d0",
-            "crc": 3327308757,
-            "size": 1179862,
+            "hash": "e9597a9ae50ae900826ee01b0c1032a6",
+            "crc": 4130095764,
+            "size": 1179020,
             "dependencies": []
         },
         {
@@ -2252,16 +2252,16 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ef_bossdie_1.kb",
-            "hash": "e862b0f28ed9816a650a8b9fd7450ecb",
-            "crc": 1934007257,
-            "size": 179894,
+            "hash": "4b120e69b8984509685a4e71cf59e811",
+            "crc": 2719437704,
+            "size": 179418,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ef_bossescape_1.kb",
-            "hash": "d603546feb9ade773066516aa91807c1",
-            "crc": 3685286358,
-            "size": 213133,
+            "hash": "e51d08d2be87294cb69e3b5bcfb3bb75",
+            "crc": 1939954395,
+            "size": 212554,
             "dependencies": []
         },
         {
@@ -2315,9 +2315,9 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ef_kexile_1.kb",
-            "hash": "0ead2515de8fcc59d10b4fe4cf72de75",
-            "crc": 2546278676,
-            "size": 174527,
+            "hash": "48eebb91090df8527bf319a1353f3645",
+            "crc": 2849510955,
+            "size": 174108,
             "dependencies": []
         },
         {
@@ -2357,16 +2357,16 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^eff_getgoldnum.kb",
-            "hash": "4152db5ff39b2401b0179abd94609e1d",
-            "crc": 1311356226,
-            "size": 1342781,
+            "hash": "550dd7310fbef842946ab6d3248b4eca",
+            "crc": 1121230515,
+            "size": 112454,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^eff_scenegoldlabel.kb",
-            "hash": "7394dbcd535d48e449795f6fbc7753f3",
-            "crc": 118498667,
-            "size": 1341564,
+            "hash": "b2150d31a438f73eb85c1f79f38d3ab5",
+            "crc": 3900951920,
+            "size": 111129,
             "dependencies": []
         },
         {
@@ -2385,44 +2385,44 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^hero^101.kb",
-            "hash": "1eb3282438a3a9c72dddffd5778276e5",
-            "crc": 6766144,
-            "size": 648392,
+            "hash": "bfdbdedbef6383c2031794857fb426ba",
+            "crc": 3908994873,
+            "size": 647631,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^hero^102.kb",
-            "hash": "7a20453a06c630dbf64361c9a86034cb",
-            "crc": 506711094,
-            "size": 746043,
+            "hash": "0878e163d6c4d73abaa593a748765018",
+            "crc": 61418881,
+            "size": 745432,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^hero^103.kb",
-            "hash": "1858ba5f8d937791a9141fbb0c122e40",
-            "crc": 2868575587,
-            "size": 691191,
+            "hash": "3ec033280e1d5e9ad3fa60d241e2a5f6",
+            "crc": 4101134947,
+            "size": 691050,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^hero^104.kb",
-            "hash": "602e9e0b9381fba122629861aa603417",
-            "crc": 3382756001,
-            "size": 713580,
+            "hash": "b67e470bccf9ea3e8b7a019f7ee77c85",
+            "crc": 1151437441,
+            "size": 713173,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^hero^105.kb",
-            "hash": "76b2d09eb824ebbcc0627d46289251d8",
-            "crc": 783535245,
-            "size": 652557,
+            "hash": "a2652302727873682831cf3e64863e01",
+            "crc": 1328275110,
+            "size": 652204,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^hero^106.kb",
-            "hash": "971ab811b232916313bbcae6c38f9e22",
-            "crc": 621459049,
-            "size": 618753,
+            "hash": "6f6b300a5569841057695d1c6543f041",
+            "crc": 2070315422,
+            "size": 618445,
             "dependencies": []
         },
         {
@@ -3099,9 +3099,9 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^skill^11031.kb",
-            "hash": "1b848e71a64d7f0da8a4f7869221cf74",
-            "crc": 2965510921,
-            "size": 824261,
+            "hash": "bd32dec43d8652d2fe8756201068feac",
+            "crc": 2120577810,
+            "size": 824464,
             "dependencies": []
         },
         {
@@ -3358,163 +3358,163 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_awardcount.kb",
-            "hash": "18ccbb474ede21553cc81e5a482076a3",
-            "crc": 106332066,
-            "size": 1604308,
+            "hash": "b91ab8fba8413d235de59f10e1a4fbee",
+            "crc": 2513857738,
+            "size": 374634,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_box_cost.kb",
-            "hash": "9e1d29935f0e022d46d507f5e4eaf4a2",
-            "crc": 2662618161,
-            "size": 1843142,
+            "hash": "731be4dcf398ebd0d0c22e139bcf9a1d",
+            "crc": 2384753110,
+            "size": 1839620,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_box_hide.kb",
-            "hash": "1269dc7778feece5cbf7fc6ea28f3483",
-            "crc": 3134734967,
-            "size": 176198,
+            "hash": "19c071e7d9305c1e1fb621241291872b",
+            "crc": 1581071038,
+            "size": 175392,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_energyget.kb",
-            "hash": "44ac6a4316dcbafe681fd921945d60ab",
-            "crc": 2975896336,
-            "size": 842264,
+            "hash": "2a291d3c433b5daeda0971fb3db036d0",
+            "crc": 1880048814,
+            "size": 841828,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_extra_time.kb",
-            "hash": "4250984320c54fa6d7fa912af70b7793",
-            "crc": 1026414479,
-            "size": 262123,
+            "hash": "9659e69e5eedf2ae727348fed20a918c",
+            "crc": 2963273125,
+            "size": 261599,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_1.kb",
-            "hash": "1ac790a004175a923db93fdd4a6eaf7b",
-            "crc": 692744401,
-            "size": 4865554,
+            "hash": "bf9661454102eefd5e919062d7d26975",
+            "crc": 4076844553,
+            "size": 3629180,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_10.kb",
-            "hash": "a679accc9424648413a7e82214b49b3f",
-            "crc": 3504038335,
-            "size": 1733218,
+            "hash": "337543429ac292b035eb102dda707757",
+            "crc": 1754088056,
+            "size": 504380,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_2.kb",
-            "hash": "b93eeb37e21a8dcb67239e69dc76fcf8",
-            "crc": 2276045268,
-            "size": 4844681,
+            "hash": "f9d7d88394838feb22af6df707780822",
+            "crc": 3824254719,
+            "size": 3609444,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_3.kb",
-            "hash": "1fe3389b2ac85d12834f1d3c80e80381",
-            "crc": 3884675703,
-            "size": 1739536,
+            "hash": "21102bd83644f99d486407b9e43826c3",
+            "crc": 2550516488,
+            "size": 510175,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_4.kb",
-            "hash": "1ae4fe0216a90557a959e9775135c0cc",
-            "crc": 4252956341,
-            "size": 1525892,
+            "hash": "f457c6293973c98223dff06b37c39827",
+            "crc": 4012574269,
+            "size": 294425,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_5.kb",
-            "hash": "a39f61c194c6599a66ad1a2fa42de280",
-            "crc": 792976367,
-            "size": 1785839,
+            "hash": "6011d1fa3b2b5fa8e95e13786be4dd9b",
+            "crc": 3836857590,
+            "size": 557177,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_6.kb",
-            "hash": "80cc1d0dc36cdde555bcc6a8f70febff",
-            "crc": 2682011937,
-            "size": 4658755,
+            "hash": "0c44f73135638018cd1f656bd1a6fa52",
+            "crc": 4049161772,
+            "size": 3425236,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_7.kb",
-            "hash": "024598b4a77497873c868b17e4627fee",
-            "crc": 691590998,
-            "size": 3538290,
+            "hash": "773d67441f1e50d4f38f894899333d57",
+            "crc": 175083600,
+            "size": 2305585,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_8.kb",
-            "hash": "923140c56943d9ab6fae9f217fca8aba",
-            "crc": 1356474090,
-            "size": 3731303,
+            "hash": "22b4866a22526caeeb62d2e6124eddba",
+            "crc": 3899846148,
+            "size": 2502424,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_fishtotal_9.kb",
-            "hash": "945084977e464d7e50099731e8433b50",
-            "crc": 2562979449,
-            "size": 2175586,
+            "hash": "4cd4aab3ab7e4c46a2339ec518bdd045",
+            "crc": 298546698,
+            "size": 945180,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_gold.kb",
-            "hash": "a4233d2edd52046578f028109d38d57a",
-            "crc": 3079006035,
-            "size": 50169,
+            "hash": "40bf963261afd976fd14309208d8f66b",
+            "crc": 2120141744,
+            "size": 49771,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_hero_enter.kb",
-            "hash": "12033467903230429411aa9ceef16954",
-            "crc": 2551764798,
-            "size": 691300,
+            "hash": "717cef2605f07133c8ae8499813672b2",
+            "crc": 1033697730,
+            "size": 691128,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_herototal_1.kb",
-            "hash": "d2b23db5775b82f34e66b29b4974468d",
-            "crc": 3727713517,
-            "size": 3871925,
+            "hash": "e95663ae43ca8f46e941a038f9bff6b4",
+            "crc": 707719573,
+            "size": 2671247,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_itemtotal_1.kb",
-            "hash": "90e202b2bdfc5d1582a4b6414cc6323c",
-            "crc": 4059545972,
-            "size": 1728930,
+            "hash": "1ddee2ffaa71a8ed0b5515615f532880",
+            "crc": 2054301107,
+            "size": 500369,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_skilltotal_1.kb",
-            "hash": "b55a0160b3aa7b9f00169a1490710aa6",
-            "crc": 1755836547,
-            "size": 1618039,
+            "hash": "2a21b2fe2cc7f9ad832ff5e9f767e0c2",
+            "crc": 3574417486,
+            "size": 387291,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_skilltotal_2.kb",
-            "hash": "b515fb05dc784fe3705bd4db7fcef2b7",
-            "crc": 4081636936,
-            "size": 1597974,
+            "hash": "8cae06d9e8bf262694dc2739c0d580be",
+            "crc": 941088123,
+            "size": 369772,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_skilltotal_3.kb",
-            "hash": "1069da8b120fc0c344e5af6277db203f",
-            "crc": 3251341404,
-            "size": 1652839,
+            "hash": "386b5176e06dcfd29621a980f794e2c4",
+            "crc": 3225270943,
+            "size": 423824,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^anim_xiuyuqi.kb",
-            "hash": "93ff8d7f5edb33899a8acc1ae12525f2",
-            "crc": 2593729455,
-            "size": 77264,
+            "hash": "91464463ea265a4fdbb4857eefe6b8f6",
+            "crc": 2610647842,
+            "size": 76585,
             "dependencies": []
         },
         {
@@ -3554,9 +3554,9 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^ef_bosscomingtip_1.kb",
-            "hash": "3be8c6300a2c5a5e67384023c9de946a",
-            "crc": 471582107,
-            "size": 2232720,
+            "hash": "32d59ea35504a7be78c8262c99607e2c",
+            "crc": 3583372987,
+            "size": 2232337,
             "dependencies": []
         },
         {
@@ -3575,23 +3575,23 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^ef_paradecoming.kb",
-            "hash": "14fe2694d54198e2e8317c4a2b2dc6f5",
-            "crc": 2784826842,
-            "size": 128537,
+            "hash": "b93d89b10d4dc8dd478164c1c52ac04a",
+            "crc": 4854519,
+            "size": 128214,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^ef_table_1.kb",
-            "hash": "372fdc45757489246782bb0de438a09c",
-            "crc": 982723504,
-            "size": 1437512,
+            "hash": "e15be75155a505a0678752db20c4560f",
+            "crc": 63134950,
+            "size": 1437006,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^ef_table_2.kb",
-            "hash": "250560c070d8dc4102b8a2b8c93ac610",
-            "crc": 1437096122,
-            "size": 940031,
+            "hash": "b3c098ef92dfbc61c7833473113d50dd",
+            "crc": 3611132740,
+            "size": 940488,
             "dependencies": []
         },
         {
@@ -3610,23 +3610,23 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^eff_lockfish_1.kb",
-            "hash": "9aaa0e5038e0bd13007397ed3898ddfd",
-            "crc": 1072000739,
-            "size": 78686,
+            "hash": "da83d353043eb451e8474d5b4041534a",
+            "crc": 86072053,
+            "size": 78417,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^eff_worldbosscoming.kb",
-            "hash": "1dead5b8f3101995dd53f873305374c1",
-            "crc": 188450976,
-            "size": 675750,
+            "hash": "ec99257ca8cc4169d8fac664da83d750",
+            "crc": 4217467793,
+            "size": 676541,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^eff_worldbossdie.kb",
-            "hash": "c07afe67bc4108e2efbd15077f5e6100",
-            "crc": 1555393237,
-            "size": 2590414,
+            "hash": "ab510625ee287f6b9ec5764f87295de2",
+            "crc": 127841476,
+            "size": 2589407,
             "dependencies": []
         },
         {
@@ -3638,16 +3638,16 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^icon_01.kb",
-            "hash": "da446765152ed338ee61e9027440718c",
-            "crc": 570974730,
-            "size": 543528,
+            "hash": "8dd5cef54355ce45171ff7958e90ecf8",
+            "crc": 1777230212,
+            "size": 543358,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^icon_02.kb",
-            "hash": "4fae83f73c826732bc9ef332d89cfef4",
-            "crc": 2490187596,
-            "size": 216519,
+            "hash": "9dcbc3b48b370c1ee99970a9d437e75f",
+            "crc": 1561284646,
+            "size": 216067,
             "dependencies": []
         },
         {
@@ -3659,9 +3659,9 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^ui^item_chest_user.kb",
-            "hash": "5d5a043aead092efbaacdcaa3abcc91b",
-            "crc": 3919275676,
-            "size": 3184209,
+            "hash": "f1b61658b6155af1ba165d9efa36e2b3",
+            "crc": 2250854952,
+            "size": 3188276,
             "dependencies": []
         },
         {
@@ -3687,9 +3687,9 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^effects^uieff_mutiplealt.kb",
-            "hash": "c63baa61cb0c9b38ba1e10decc65472c",
-            "crc": 1716714693,
-            "size": 1913038,
+            "hash": "2b8bbbab93fdc7646f2808ed190ad419",
+            "crc": 2871796647,
+            "size": 1912590,
             "dependencies": []
         },
         {
@@ -3736,51 +3736,51 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^launcher^pt_1001.kb",
-            "hash": "cd1a99e1a77fc9f692a8897f517bbfa5",
-            "crc": 1215946215,
-            "size": 2012636,
+            "hash": "792d9ea2fc9218c541817002586679f9",
+            "crc": 958017110,
+            "size": 2012579,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^launcher^pt_1002.kb",
-            "hash": "1c29d949bd2feac83b238463f0845c79",
-            "crc": 1607000989,
-            "size": 1461660,
+            "hash": "4c539d7e0373cafbc0d3e1638e41bdc8",
+            "crc": 2496816403,
+            "size": 1461344,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^launcher^pt_1003.kb",
-            "hash": "bba50c3ca1753035a5aa29f85e9d0aae",
-            "crc": 2256369217,
-            "size": 1872046,
+            "hash": "1f28a6e7ebf9b20434cc0907cd34321e",
+            "crc": 2927916234,
+            "size": 1872990,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^launcher^pt_1004.kb",
-            "hash": "b9b60ede2835922febcf0e15d24e1752",
-            "crc": 3414020254,
-            "size": 1595919,
+            "hash": "d4f52c45822cb692158162f0b27a6220",
+            "crc": 3270742009,
+            "size": 1595547,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^launcher^pt_1004_e.kb",
-            "hash": "9122c9330cbbcfb4a9a5ba54e99373f4",
-            "crc": 87387405,
-            "size": 1534388,
+            "hash": "b2f55ee68c05f8d2234b84787bc79afc",
+            "crc": 1532106577,
+            "size": 1534187,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^launcher^pt_1104.kb",
-            "hash": "2f979211dd836118d39fddc7abe9aff3",
-            "crc": 2221195269,
-            "size": 1596258,
+            "hash": "20538248b04aac87b1a5b697499af722",
+            "crc": 1264639053,
+            "size": 1595864,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^launcher^pt_11041_1.kb",
-            "hash": "457f34ce76f6e0d5c485c9fdfa491106",
-            "crc": 1433515707,
-            "size": 1533254,
+            "hash": "39fb3bed3dc70c8e89d3fa9435e52543",
+            "crc": 3830259632,
+            "size": 1532864,
             "dependencies": []
         },
         {
@@ -4366,118 +4366,118 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^__res.kb",
-            "hash": "868da54e22dc8d9119141c6fe3d7304b",
-            "crc": 2722234651,
-            "size": 9623680,
+            "hash": "8cee1cecb2cc1f73c724247c978f8ad5",
+            "crc": 3387400347,
+            "size": 9625397,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^battleui.kb",
-            "hash": "d1161f26e974c37ef7726d64ee08a6cd",
-            "crc": 896999394,
-            "size": 7634449,
+            "hash": "9b905141d89536ff5aea65a51a82a727",
+            "crc": 2063125346,
+            "size": 7627563,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^bossawardgolddrop.kb",
-            "hash": "b179bb076e872507746e4609989b5d26",
-            "crc": 858613693,
-            "size": 2340082,
+            "hash": "dc816db08eb9158a30e3307e4293313a",
+            "crc": 676823408,
+            "size": 1110305,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^bosscheck.kb",
-            "hash": "5cb1fb7351e487bbb7dc23bc62772c19",
-            "crc": 1433873284,
-            "size": 4453647,
+            "hash": "d45ad6a63fa858d8c07a87149aa24655",
+            "crc": 2465848769,
+            "size": 4457167,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^bossrank.kb",
-            "hash": "9e1579111751624d4aafcc07fb6abb91",
-            "crc": 901259265,
-            "size": 5591669,
+            "hash": "d2115a4742abede7a29d4387ea200400",
+            "crc": 2896990724,
+            "size": 5585353,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^changelauncherui.kb",
-            "hash": "bbb28bc7a1066a34ee8a1bf448d7521c",
-            "crc": 2611127387,
-            "size": 4392059,
+            "hash": "48b210295c31abf6a97d2f81361365e6",
+            "crc": 271600743,
+            "size": 4404749,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^combo_ui.kb",
-            "hash": "130d9828db5ad61f6614317c9301b15c",
-            "crc": 1181164259,
-            "size": 172137,
+            "hash": "980841eb17c00e1df637e7a33ad4e0dc",
+            "crc": 1358096679,
+            "size": 171222,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^countdownview.kb",
-            "hash": "19b355d8fb308510b0304beefd6cc877",
-            "crc": 3067423303,
-            "size": 4782552,
+            "hash": "09d3f4cb336f14490749ef2644ba7f04",
+            "crc": 4061799688,
+            "size": 4785738,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^eff_bosscoming.kb",
-            "hash": "03eeccf92894be318dc2097909838dab",
-            "crc": 2510152610,
-            "size": 2754519,
+            "hash": "99970165747ec8d75af239f892e396c2",
+            "crc": 3910648849,
+            "size": 2756284,
             "dependencies": [
                 "fish3d/assets^legend^fish3d^asset^gameres^textures^boss^boss1.kb"
             ]
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^fishbubbleui.kb",
-            "hash": "f174381033304eddff3ee664970e771d",
-            "crc": 993242928,
-            "size": 2538170,
+            "hash": "c7c0f69ed68c45d5778c12a301d05e37",
+            "crc": 856410948,
+            "size": 2536725,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^goldawarditemdrop.kb",
-            "hash": "d2c3f4bc68207a1ca9914f3bff0c985a",
-            "crc": 3782927092,
-            "size": 2481667,
+            "hash": "3499267c169a7ea4ad53aad257696a1a",
+            "crc": 2226384451,
+            "size": 1251934,
             "dependencies": [
                 "fish3d/assets^legend^fish3d^asset^gameres^textures^boss^boss1.kb"
             ]
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^launcherseat0.kb",
-            "hash": "04ed9e6bcace37fc3b17c4ac940c917f",
-            "crc": 648868566,
-            "size": 11182777,
+            "hash": "430964d4d14d9b630b893e33b68ef38b",
+            "crc": 3851642234,
+            "size": 11190592,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^launcherseat1.kb",
-            "hash": "5094329e590799104e0043a22a731625",
-            "crc": 2619211887,
-            "size": 6249231,
+            "hash": "520366548ccf02a9287147595308734d",
+            "crc": 1885324807,
+            "size": 6255167,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^launcherseat2.kb",
-            "hash": "ca49f13dbdef13d88f565cce237f47e8",
-            "crc": 1045920488,
-            "size": 6248626,
+            "hash": "3fdd8c6103839b3284d05415086ac319",
+            "crc": 1927863012,
+            "size": 6254775,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^launcherseat3.kb",
-            "hash": "42eaa0f029021b9ed0305daf646d39ad",
-            "crc": 4147742881,
-            "size": 6247449,
+            "hash": "c0a674e292f08a357d2db5d1f9e40683",
+            "crc": 2737921872,
+            "size": 6254403,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^launcherseat4.kb",
-            "hash": "f018488083d96962431a4f436434d760",
-            "crc": 3495251471,
-            "size": 6906820,
+            "hash": "3c19f1b0032ece2c966c3473903b9df6",
+            "crc": 3704046917,
+            "size": 6907285,
             "dependencies": []
         },
         {
@@ -4489,114 +4489,114 @@
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^progress_bar.kb",
-            "hash": "9b331d18448b86163aadc34a90485539",
-            "crc": 4070938657,
-            "size": 977211,
+            "hash": "bd2e3001d4681e02e1971badbcfdcdc7",
+            "crc": 2129153118,
+            "size": 976681,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^quickbuyui.kb",
-            "hash": "5823732fbb54dce76d88e93e3c880393",
-            "crc": 3124506770,
-            "size": 6727220,
+            "hash": "b4ff3692d46893d505ab3423b3ca4e69",
+            "crc": 1288828387,
+            "size": 6721215,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_bomb_battle.kb",
-            "hash": "ce5abec395eabd2bf49cf35a557c30ca",
-            "crc": 15332305,
-            "size": 13123979,
+            "hash": "47c41a5e7ab79735591a6fd47ac7ff4e",
+            "crc": 3402356771,
+            "size": 11811554,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_exitgame.kb",
-            "hash": "e39946f6b40d88069fbe08a7f88eed06",
-            "crc": 2330957091,
-            "size": 9361461,
+            "hash": "d418cdf4d62f6e4d9a6a55b4083c5171",
+            "crc": 914596158,
+            "size": 8075925,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_fcp.kb",
-            "hash": "ca8e014ef1b9e7b6f93f077b7995683c",
-            "crc": 473766194,
-            "size": 643129,
+            "hash": "7d0c6a7a908c1b0ad215ebd2459c8959",
+            "crc": 1102332212,
+            "size": 642823,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_fishinfo.kb",
-            "hash": "44bcfbaca7c911a18163e29415b58084",
-            "crc": 1275709365,
-            "size": 7914235,
+            "hash": "2b64083ecf6eaf2a63b961c673e86bb3",
+            "crc": 282307142,
+            "size": 7933526,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_help.kb",
-            "hash": "092fde2cad426658321182bb8c1a96ba",
-            "crc": 1425611891,
-            "size": 6962553,
+            "hash": "46a92addc4905e6e3a80799f763f2f8d",
+            "crc": 1176610240,
+            "size": 6962468,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_mfp.kb",
-            "hash": "40ffc5c072e22cdaa488cc18b9931210",
-            "crc": 755604759,
-            "size": 649556,
+            "hash": "8489fbdfbcbd9ebeac9d28434df6f653",
+            "crc": 1717510874,
+            "size": 649405,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_nlp.kb",
-            "hash": "c491486f39765d1d92e80b959ac1250a",
-            "crc": 1983589581,
-            "size": 667950,
+            "hash": "5f717fb2ae727ecd1db0d4573f218145",
+            "crc": 4036358180,
+            "size": 668000,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_notoperatetick.kb",
-            "hash": "849da7a287dab2e74ffd58e367bd705f",
-            "crc": 2282197326,
-            "size": 2846368,
+            "hash": "1d58307ed11258e5cdefa49048f342f0",
+            "crc": 2035191633,
+            "size": 2845985,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_setting.kb",
-            "hash": "1f3292549252af3ba7d54070019b27f5",
-            "crc": 881227058,
-            "size": 6024354,
+            "hash": "9270cacdd26b1b009f012c42933e3272",
+            "crc": 3900287646,
+            "size": 6025336,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_ticks.kb",
-            "hash": "206b8e84defdb5957f469eb143071c29",
-            "crc": 3416440593,
-            "size": 3189077,
+            "hash": "660e6f3d34598750a7387b1b33b9ba3d",
+            "crc": 3422253818,
+            "size": 3183332,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_tujian.kb",
-            "hash": "bbf1b7bc6b5feeedd07418b369f35807",
-            "crc": 3956365776,
-            "size": 9792234,
+            "hash": "775461d7119155f5adfdf8d292c8987e",
+            "crc": 1734689674,
+            "size": 9790566,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^ui_zjp.kb",
-            "hash": "4143a9cf96c0f244830a0902c4402e08",
-            "crc": 4217950241,
-            "size": 720340,
+            "hash": "724cbb1cf2c0a332b0d154505bc7115b",
+            "crc": 324569183,
+            "size": 720199,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^uieff_zhuanpan.kb",
-            "hash": "14bbf038d0db3d2c504af95f5763b0d3",
-            "crc": 3888315701,
-            "size": 1637984,
+            "hash": "8a703e258c060a6bc24a8500007e1276",
+            "crc": 1613487061,
+            "size": 1639150,
             "dependencies": []
         },
         {
             "name": "fish3d/assets^legend^fish3d^asset^gameres^prefabs^ui^wordbosshelp.kb",
-            "hash": "0744fd2101731c8ffa75728e7f63eedc",
-            "crc": 2887369966,
-            "size": 7939475,
+            "hash": "28d1b3c95b99ffe9c187f6c38e22e152",
+            "crc": 550639372,
+            "size": 7936695,
             "dependencies": []
         },
         {
@@ -5266,8 +5266,8 @@
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^config^bytes^lk_fish.kb",
-            "hash": "bddf8ae52e7cd6b84a8d910ddffe136e102238f631bcbe80c5ab2b1363306891",
-            "crc": 1657713304,
+            "hash": "0f05af4f241213c2e92d4d0ef3979d0111cea634ab888eed299bca00df055470",
+            "crc": 213374711,
             "size": 5313,
             "dependencies": []
         },
@@ -6925,51 +6925,51 @@
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^effects^ui^anim_gold.kb",
-            "hash": "d7acbe0891f24975486a7c3fe78d41cf",
-            "crc": 226746173,
-            "size": 354282,
+            "hash": "e6925fab9c07be4ff53d22010647cbb4",
+            "crc": 1762389347,
+            "size": 353188,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^effects^ui^ef_table.kb",
-            "hash": "d490a6470c02f910655f83abfdeae71d",
-            "crc": 224809413,
-            "size": 3800997,
+            "hash": "75d964bb2be52410ddb17914ec88dc36",
+            "crc": 2354842503,
+            "size": 3799764,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^effects^ui^eff_gold.kb",
-            "hash": "33c7f99bf4abc22b93a47ec8e2d6ab72",
-            "crc": 1328146644,
-            "size": 37390,
+            "hash": "7f3888c536e1a9f6956dae967d983bf3",
+            "crc": 1260226000,
+            "size": 37480,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^effects^ui^fish_appear_tip.kb",
-            "hash": "d8035adf64fe7971bca90832bd457aa7",
-            "crc": 2935360772,
-            "size": 3792540,
+            "hash": "6276d5ccdeb2c54966c20c0f88b2d3a3",
+            "crc": 2336418318,
+            "size": 3791538,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^effects^ui^notice_tip_leave.kb",
-            "hash": "d7a27fd49168c5b02e860c1588da684f",
-            "crc": 289007837,
-            "size": 3346412,
+            "hash": "79ed9a05844be827bad9ee53a178b945",
+            "crc": 1683572762,
+            "size": 3346159,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^effects^ui^ui_bigtotal.kb",
-            "hash": "96da47ef0d9e7cb67ee4cf5eae8680b3",
-            "crc": 3587596148,
-            "size": 71408,
+            "hash": "cc05603dd233856e26cc341a4e30bff8",
+            "crc": 2040790483,
+            "size": 71366,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^effects^ui^ui_randomtotal.kb",
-            "hash": "d7c549077de8a85cec3c79f2ab94fe98",
-            "crc": 3147866353,
-            "size": 1699236,
+            "hash": "c3626a0bb43c699587a7604d2718dc78",
+            "crc": 1415718124,
+            "size": 1701415,
             "dependencies": []
         },
         {
@@ -7380,107 +7380,107 @@
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^bg_tabletemp.kb",
-            "hash": "a84fe7d7957632735938d9cd429f66da",
-            "crc": 111893844,
-            "size": 8124326,
+            "hash": "a8d4c2e972f7b0c721be91e66f3d4af8",
+            "crc": 3908118059,
+            "size": 8121419,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_autoscore.kb",
-            "hash": "f6e3d866f5a126f6b62c8def945673ec",
-            "crc": 2711730573,
-            "size": 2321745,
+            "hash": "30281741c522aa127d5fb68304344b85",
+            "crc": 1986696442,
+            "size": 2323563,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_bank.kb",
-            "hash": "4a869287fe8c3df2ed34540081391266",
-            "crc": 345744323,
-            "size": 5605906,
+            "hash": "a55544da608e5d5cb717e16a96fa37e3",
+            "crc": 2687376677,
+            "size": 5605815,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_battle.kb",
-            "hash": "b243cdbe80988a782d84c6523b977a09",
-            "crc": 2693128091,
-            "size": 6661949,
+            "hash": "dfb4dede78c4b5ff7536350f0873db13",
+            "crc": 2758870672,
+            "size": 6660929,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_exit.kb",
-            "hash": "6b63d75dc536631300faf009be69c599",
-            "crc": 1423932632,
-            "size": 2323918,
+            "hash": "3dab0b88cc1c85278218f87bcb8e25d0",
+            "crc": 3949851426,
+            "size": 2325608,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_handbook.kb",
-            "hash": "f418d8123746527443532441c1ab2c74",
-            "crc": 96787215,
-            "size": 4439984,
+            "hash": "d1b7cbe31770c2e99ce124ea121fa84f",
+            "crc": 3966127448,
+            "size": 4442475,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_help.kb",
-            "hash": "b91253a7a60207317c884512bf281e0e",
-            "crc": 662441906,
-            "size": 2947914,
+            "hash": "4d02f87d96ab2130dfce82861523071f",
+            "crc": 3205605432,
+            "size": 2949832,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_kefu.kb",
-            "hash": "a1d2232866a9ef5fcabffe6a71d10543",
-            "crc": 2327347264,
-            "size": 2321010,
+            "hash": "e5bd88fd897349b92bbdcf078e039c65",
+            "crc": 2139235969,
+            "size": 2323352,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_loading.kb",
-            "hash": "af918efcee15cbce00cb33befc8afe84",
-            "crc": 1228032730,
-            "size": 6456812,
+            "hash": "319a04cfe45ca6b812b52195db0c5744",
+            "crc": 2987537105,
+            "size": 6458645,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_main.kb",
-            "hash": "22ed7d816d54b7d1f58fa284caa588cd",
-            "crc": 2188209294,
-            "size": 9332708,
+            "hash": "17e47a5ee5d5ea3734f140adac0c82d7",
+            "crc": 2320704819,
+            "size": 9333699,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_quit.kb",
-            "hash": "92eaa71a594a478dc3a86ef5088bed72",
-            "crc": 937029434,
-            "size": 2322048,
+            "hash": "d3a8920008337a1af96fe7cbbcf12c45",
+            "crc": 2265104104,
+            "size": 2324282,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_setting.kb",
-            "hash": "8e115aa9a6b8297628879920a78c9c67",
-            "crc": 488484004,
-            "size": 2321162,
+            "hash": "6fb37313893c3be8bae35c0a352c215e",
+            "crc": 4119139128,
+            "size": 2320392,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_tables.kb",
-            "hash": "76a5a9331954f6ce60ab397cfad0da8c",
-            "crc": 3349912497,
-            "size": 2323706,
+            "hash": "78077010cd6dc131fc607bd28c37c36c",
+            "crc": 4157120689,
+            "size": 2322955,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_tujian.kb",
-            "hash": "6fecec7c949e215c0ed7e96516497810",
-            "crc": 3780081616,
-            "size": 5810130,
+            "hash": "e6d79ff20d45f292e37fa797cc9bc2cf",
+            "crc": 3399311220,
+            "size": 5811066,
             "dependencies": []
         },
         {
             "name": "fishlk/assets^legend^fishlk^asset^gameres^prefabs^ui^ui_lk_xiuyuqi.kb",
-            "hash": "2448f8bda13fb55a8d619a8e60544d24",
-            "crc": 4256429479,
-            "size": 561732,
+            "hash": "b93ccf6399d0bbaaa9ced9809700ed97",
+            "crc": 1086426012,
+            "size": 561161,
             "dependencies": []
         },
         {
@@ -8891,6 +8891,20 @@
             "dependencies": []
         },
         {
+            "name": "fqzs/assets^legend^fqzs^asset^gameres^codexfqzs^sprites^res^chip-selection-frame.kb",
+            "hash": "e1ed6b27cc1e24a83986e899cae2504e",
+            "crc": 1407368480,
+            "size": 7643,
+            "dependencies": []
+        },
+        {
+            "name": "fqzs/assets^legend^fqzs^asset^gameres^codexfqzs^sprites^res^chip-selection-marker.kb",
+            "hash": "b92b359e044591c4113dc9d3e2b16c5b",
+            "crc": 3862770006,
+            "size": 2479,
+            "dependencies": []
+        },
+        {
             "name": "fqzs/assets^legend^fqzs^asset^gameres^codexfqzs^sprites^res^ckxx.kb",
             "hash": "55005f9752f49d71c28c05f8d9ca4742",
             "crc": 2085032235,
@@ -9550,21 +9564,17 @@
         },
         {
             "name": "fqzs/assets^legend^fqzs^asset^gameres^dependencies^fishtexture^gamehall^hallatlas^59hallhead.kb",
-            "hash": "f8224c5dccb4e167eb4313eea8e42126",
-            "crc": 1346650479,
-            "size": 116020,
-            "dependencies": [
-                "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored.kb"
-            ]
+            "hash": "bfa1752112783157cad8cd3b1a665f3d",
+            "crc": 3015774442,
+            "size": 132883,
+            "dependencies": []
         },
         {
             "name": "fqzs/assets^legend^fqzs^asset^gameres^dependencies^fishtexture^gamehall^uiatlas^公共资源^common.kb",
-            "hash": "f5cbc05a9304185c606442331e74d76e",
-            "crc": 1861656268,
-            "size": 1258733,
-            "dependencies": [
-                "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored.kb"
-            ]
+            "hash": "c0c433c0c9a79d85dcb0000068f628cd",
+            "crc": 3726449588,
+            "size": 1279265,
+            "dependencies": []
         },
         {
             "name": "fqzs/assets^legend^fqzs^asset^gameres^dependencies^game_fish^game_523^effect^textures^light_20_m_2.kb",
@@ -9596,20 +9606,6 @@
             "hash": "66b7df745fbd1013e5d1c9445c41eb46",
             "crc": 1471620638,
             "size": 3222,
-            "dependencies": []
-        },
-        {
-            "name": "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored legacy.kb",
-            "hash": "8ccad5a60e39a54b2a493b3eb1a91d7c",
-            "crc": 3311586061,
-            "size": 18281,
-            "dependencies": []
-        },
-        {
-            "name": "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored.kb",
-            "hash": "fc0d8c49fe32ac5d35b5eea48f3dc84c",
-            "crc": 3104216326,
-            "size": 18278,
             "dependencies": []
         },
         {
@@ -9805,15 +9801,13 @@
         },
         {
             "name": "fqzs/assets^legend^fqzs^asset^gameres^prefabs^ui^ui_fqzs_main.kb",
-            "hash": "1229823d9d0f73cf8f9bbb7da1a29b8e",
-            "crc": 39654925,
-            "size": 56490,
+            "hash": "979b28491452c947ce4b637f58b68e06",
+            "crc": 2837859375,
+            "size": 74136,
             "dependencies": [
                 "fqzs/assets^legend^fqzs^asset^gameres^dependencies^center^font^hkyt.kb",
                 "fqzs/assets^legend^fqzs^asset^gameres^dependencies^center^font^hkytw9.kb",
                 "fqzs/assets^legend^fqzs^asset^gameres^dependencies^fishtexture^gamehall^hallatlas^59hallhead.kb",
-                "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored legacy.kb",
-                "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored.kb",
                 "fqzs/assets^legend^fqzs^asset^gameres^effect^counttime.kb",
                 "fqzs/assets^legend^fqzs^asset^gameres^effect^times.kb"
             ]
@@ -9839,27 +9833,23 @@
         },
         {
             "name": "fqzs/assets^legend^fqzs^asset^gameres^prefabs^ui^ui_fqzs_rule.kb",
-            "hash": "bc71a50af525b5b77db1a63e2bdce807",
-            "crc": 1293355087,
-            "size": 6817,
-            "dependencies": [
-                "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored legacy.kb"
-            ]
+            "hash": "155d1ceb3c4a5b4fbc4d0e27cb4b7bdd",
+            "crc": 442034116,
+            "size": 23518,
+            "dependencies": []
         },
         {
             "name": "fqzs/assets^legend^fqzs^asset^gameres^prefabs^ui^ui_fqzs_setting.kb",
-            "hash": "a2b89849cc7596e4894331c26c89a840",
-            "crc": 236175345,
-            "size": 10369,
-            "dependencies": [
-                "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored legacy.kb"
-            ]
+            "hash": "bfef5800c2d26e28544e0d73e0e8c51a",
+            "crc": 2574105518,
+            "size": 27899,
+            "dependencies": []
         },
         {
             "name": "fqzs/assets^legend^fqzs^asset^gameres^prefabs^ui^ui_fqzschooseroom.kb",
-            "hash": "b31c48d9629d89704fc56d312baec028",
-            "crc": 1088021983,
-            "size": 38510,
+            "hash": "c3ab5e35a120a027c91a9348b7dea0fd",
+            "crc": 2715767255,
+            "size": 57087,
             "dependencies": [
                 "fqzs/assets^legend^fqzs^asset^gameres^dependencies^fishtexture^gamehall^effects^beike^lizi.kb",
                 "fqzs/assets^legend^fqzs^asset^gameres^dependencies^fishtexture^gamehall^effects^beike^skeleton.atlas.kb",
@@ -9872,8 +9862,6 @@
                 "fqzs/assets^legend^fqzs^asset^gameres^dependencies^game_fish^game_523^effect^textures^light_20_t.kb",
                 "fqzs/assets^legend^fqzs^asset^gameres^dependencies^game_fish^game_523^effect^textures^ray_01_m_1.kb",
                 "fqzs/assets^legend^fqzs^asset^gameres^dependencies^game_fish^game_523^effect^textures^ray_01_t.kb",
-                "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored legacy.kb",
-                "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit - transparent colored.kb",
                 "fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^spine^runtime^spine-unity^shaders^spine-skeleton.kb"
             ]
         },
@@ -10229,23 +10217,19 @@
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^atlas^ui_fruits_font.kb",
-            "hash": "ccc7301c2ceb21294e92b09f4c9c7344",
-            "crc": 836953248,
-            "size": 86108,
+            "hash": "8714805e24e9581c1c227c02572127ac",
+            "crc": 720339610,
+            "size": 103396,
             "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored legacy.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored.kb"
+                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb"
             ]
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^atlas^ui_fruits_game.kb",
-            "hash": "9afb65b5090c68572520c486ac8e584b",
-            "crc": 2216835958,
-            "size": 2533367,
-            "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored legacy.kb"
-            ]
+            "hash": "fe39ce91a0f5d241e817ac9a0b524bec",
+            "crc": 1111115512,
+            "size": 2548264,
+            "dependencies": []
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^effects^bigwin2^bigwin2.atlas.kb",
@@ -10351,8 +10335,7 @@
             "crc": 2539724841,
             "size": 4843,
             "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored.kb"
+                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb"
             ]
         },
         {
@@ -10361,8 +10344,7 @@
             "crc": 2873170898,
             "size": 4843,
             "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored.kb"
+                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb"
             ]
         },
         {
@@ -10371,8 +10353,7 @@
             "crc": 4193438374,
             "size": 4883,
             "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored.kb"
+                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb"
             ]
         },
         {
@@ -10381,8 +10362,7 @@
             "crc": 467497327,
             "size": 4838,
             "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored.kb"
+                "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb"
             ]
         },
         {
@@ -10393,53 +10373,116 @@
             "dependencies": []
         },
         {
+            "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number1^firuts_num-grouped.kb",
+            "hash": "beacfce1d5a3562ee1d676353120ef76",
+            "crc": 2845332740,
+            "size": 16867,
+            "dependencies": []
+        },
+        {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number1^firuts_num.kb",
-            "hash": "21cfdaaf41180213da75acc1e4abdd31",
-            "crc": 1343100698,
-            "size": 8095,
+            "hash": "33982fc7f360ce1ce1eb81e127a5c04e",
+            "crc": 3281691377,
+            "size": 8242,
+            "dependencies": [
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number1^firuts_num-grouped.kb"
+            ]
+        },
+        {
+            "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number1^font_dz-grouped.kb",
+            "hash": "f53421b48292340598891d0979fede58",
+            "crc": 2651190095,
+            "size": 31100,
             "dependencies": []
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number1^font_dz.kb",
-            "hash": "321e90c8589f40c4bc3c297c2c9ba0a9",
-            "crc": 1512000967,
-            "size": 6787,
+            "hash": "bc1bed1effdf6178e698c9695f9ed9b8",
+            "crc": 4204337503,
+            "size": 6905,
+            "dependencies": [
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number1^font_dz-grouped.kb"
+            ]
+        },
+        {
+            "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number2^font_js-grouped.kb",
+            "hash": "b1cbb07779ef3498712a6ce792b7cf2f",
+            "crc": 2887893953,
+            "size": 134487,
             "dependencies": []
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number2^font_js.kb",
-            "hash": "b85f0ebf078ec12d7ee3dc3d14f1f1f4",
-            "crc": 3268473446,
-            "size": 24880,
+            "hash": "29fc1d896717051d5642169a805b19c2",
+            "crc": 1407972115,
+            "size": 24982,
+            "dependencies": [
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number2^font_js-grouped.kb"
+            ]
+        },
+        {
+            "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number4^font_yf-grouped.kb",
+            "hash": "ad87a47570e162db63560a8b8acdf1bb",
+            "crc": 1219854045,
+            "size": 21223,
             "dependencies": []
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number4^font_yf.kb",
-            "hash": "e1876cf8a08bf3eeb657f643811ac23f",
-            "crc": 3167297449,
-            "size": 6972,
+            "hash": "4707202a5e22194c2553718658b34362",
+            "crc": 1006380013,
+            "size": 7114,
+            "dependencies": [
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number4^font_yf-grouped.kb"
+            ]
+        },
+        {
+            "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number5^fruits_num-grouped.kb",
+            "hash": "2a3e25c7f55d874a1b4dc27dbc9da4a4",
+            "crc": 1656206420,
+            "size": 11497,
             "dependencies": []
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number5^fruits_num.kb",
-            "hash": "260dfdccfbed7831fb791c5dd1544aac",
-            "crc": 1234645728,
-            "size": 6588,
+            "hash": "a6f7e08daab3e9ee761170a532a474db",
+            "crc": 2324269867,
+            "size": 6710,
+            "dependencies": [
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number5^fruits_num-grouped.kb"
+            ]
+        },
+        {
+            "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^winlose^font_ff-grouped.kb",
+            "hash": "f06d4271deb92044571e37363db0dea3",
+            "crc": 3546134109,
+            "size": 113969,
             "dependencies": []
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^winlose^font_ff.kb",
-            "hash": "8e11e28566981383ea1036920b905bea",
-            "crc": 204294975,
-            "size": 23697,
+            "hash": "094ef55874243738b74a0c35691e5fc3",
+            "crc": 3821745537,
+            "size": 23844,
+            "dependencies": [
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^winlose^font_ff-grouped.kb"
+            ]
+        },
+        {
+            "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^winlose^font_sf-grouped.kb",
+            "hash": "940defe8139c64542186c37b476683d6",
+            "crc": 1457682108,
+            "size": 119416,
             "dependencies": []
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^winlose^font_sf.kb",
-            "hash": "24295d0aceb7986cbc34e69908cc2dbc",
-            "crc": 622737479,
-            "size": 24088,
-            "dependencies": []
+            "hash": "d9723b76add4a27d2b89247d9ce4bffe",
+            "crc": 2788644356,
+            "size": 24244,
+            "dependencies": [
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^winlose^font_sf-grouped.kb"
+            ]
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^bibei^fruits_gold.kb",
@@ -10603,42 +10646,38 @@
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^bonus^wincoin01.kb",
-            "hash": "b86de4bda25fd01fa8ae27f0829eda25",
-            "crc": 2469289115,
-            "size": 2748,
+            "hash": "0c595fc5848bd4e88e54526f1ed26192",
+            "crc": 3745446617,
+            "size": 19335,
             "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf1.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored legacy.kb"
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf1.kb"
             ]
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^bonus^wincoin02.kb",
-            "hash": "1cb9b27905c5f1f888afda19e64b4ab3",
-            "crc": 2439018683,
-            "size": 2750,
+            "hash": "3daf133652975285526edbf0cd4974fa",
+            "crc": 3272336606,
+            "size": 19332,
             "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf2.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored legacy.kb"
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf2.kb"
             ]
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^bonus^wincoin03.kb",
-            "hash": "733483caf7d0b99dea5d482bb2e9f3ab",
-            "crc": 897124651,
-            "size": 2783,
+            "hash": "b3589b41ccc126fcb0bdc6f27dc2e82d",
+            "crc": 3266709924,
+            "size": 19362,
             "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf2.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored legacy.kb"
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf2.kb"
             ]
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^bonus^wincoin04.kb",
-            "hash": "7c484a6b50ed43902a5d2c48015160ee",
-            "crc": 1832419811,
-            "size": 2783,
+            "hash": "17fc188de0f0916e0c0a2d7296b215c0",
+            "crc": 1104455499,
+            "size": 19507,
             "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf1.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored legacy.kb"
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^function^goldf1.kb"
             ]
         },
         {
@@ -11553,9 +11592,9 @@
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^line^fruits_line.kb",
-            "hash": "fb19403ce6d992832540a8928f293e62",
-            "crc": 3548556035,
-            "size": 69832,
+            "hash": "1f88f884acd64f79179c5726681fe6a3",
+            "crc": 177672102,
+            "size": 74652,
             "dependencies": []
         },
         {
@@ -11567,23 +11606,23 @@
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^line^line19_30.kb",
-            "hash": "81ac34f766233e970f5585348ecd6b39",
-            "crc": 14806812,
-            "size": 105461,
+            "hash": "cf2146d7fdff56bfaf272a07d006cec3",
+            "crc": 1971170007,
+            "size": 105333,
             "dependencies": []
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^line^line1_18.kb",
-            "hash": "3f1e98d0338ca149ba64f65ba698fcec",
-            "crc": 3580479440,
-            "size": 78842,
+            "hash": "866b068e69541e10c98064d4f2f6e594",
+            "crc": 564444025,
+            "size": 89275,
             "dependencies": []
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^line^linenumber.kb",
-            "hash": "6c786bd05c3e1b73f33f0ccf2395c4ab",
-            "crc": 3943162915,
-            "size": 15844,
+            "hash": "5d9e4dccc4d56595f272f13f1e9ee33d",
+            "crc": 2917212077,
+            "size": 15917,
             "dependencies": []
         },
         {
@@ -11875,9 +11914,9 @@
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^prefabs^main^gameviewfru.kb",
-            "hash": "bf42c476629838061e2211c2d9d68411",
-            "crc": 2620819592,
-            "size": 154023,
+            "hash": "3873453939eaef8fe500d7ae46f4ccf2",
+            "crc": 652294043,
+            "size": 172367,
             "dependencies": [
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^animations^bigwin.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^animations^fruitstar.kb",
@@ -11887,9 +11926,13 @@
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^effects^bigwin^bigwin_atlas.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^effects^bigwin^bigwin_bigwin.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^effects^bigwin^bigwin_data.kb",
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number1^firuts_num-grouped.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number1^firuts_num.kb",
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number2^font_js-grouped.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number2^font_js.kb",
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number4^font_yf-grouped.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number4^font_yf.kb",
+                "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number5^fruits_num-grouped.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^asset^font^number5^fruits_num.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^bibei^fruits_gold.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^bonus^star01.kb",
@@ -11968,8 +12011,6 @@
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^line^num^jxlw_line_8_off.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^line^num^jxlw_line_9_off.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^assetbundle^fruits^images^main^incomerank.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored legacy.kb",
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored.kb",
                 "fruits/assets^legend^fruits^asset^gameres^original^third^spine^runtime^spine-unity^shaders^spine-skeleton.kb"
             ]
         },
@@ -12877,25 +12918,9 @@
         },
         {
             "name": "fruits/assets^legend^fruits^asset^gameres^original^game_normal^game_524^atlas^ui_fruits_font.kb",
-            "hash": "358bd89802bbfb346e9a576ca6bc2104",
-            "crc": 2127228515,
-            "size": 86079,
-            "dependencies": [
-                "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored.kb"
-            ]
-        },
-        {
-            "name": "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored legacy.kb",
-            "hash": "175abfc79d7002fa0c054872968a29b6",
-            "crc": 1486157159,
-            "size": 18310,
-            "dependencies": []
-        },
-        {
-            "name": "fruits/assets^legend^fruits^asset^gameres^original^third^ngui^resources^shaders^unlit - transparent colored.kb",
-            "hash": "a635fb4b0fa78fa30dec8c4bb68bea13",
-            "crc": 3052344006,
-            "size": 18297,
+            "hash": "8c8abdb170ae122f46c38971b7d63342",
+            "crc": 1673954424,
+            "size": 103215,
             "dependencies": []
         },
         {
@@ -13180,184 +13205,184 @@
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_3d_main.kb",
-            "hash": "a5c6bdec84d550bcf57a848aa615ef02",
-            "crc": 2010975527,
-            "size": 17366556,
+            "hash": "b0d83a8521d77aca2d154593e60c8806",
+            "crc": 223404617,
+            "size": 17353977,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_3d_main_rankitem.kb",
-            "hash": "7d733c30793f4e87c3b86c1f021c1778",
-            "crc": 2712952900,
-            "size": 34957,
+            "hash": "4724f937d8661abe750c59cf5cc86c84",
+            "crc": 2529613663,
+            "size": 34568,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_accountnum.kb",
-            "hash": "16b8997d624a60aafeb2f8144a80ecff",
-            "crc": 3193036582,
-            "size": 4551421,
+            "hash": "38968e6e5883b4143db3f08a9ed95617",
+            "crc": 973091703,
+            "size": 4551434,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_activities.kb",
-            "hash": "fa0f859f5b80ca7dcd0a9c4c617a172a",
-            "crc": 2928120771,
-            "size": 13019371,
+            "hash": "0a236e97b45a0e854166bbb3e583f0ad",
+            "crc": 952915476,
+            "size": 13020888,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_apprentice.kb",
-            "hash": "d64a252fdd07e2253d91ac40ab951cce",
-            "crc": 663312295,
-            "size": 6032290,
+            "hash": "46948832d25e446b372f977247a3aeb4",
+            "crc": 2719529222,
+            "size": 6032668,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_backpack.kb",
-            "hash": "ede8f5553128adfa1953f4918acfced4",
-            "crc": 1788335027,
-            "size": 4569468,
+            "hash": "7efb7de292b13eee5a88c658cd11f4c8",
+            "crc": 893117202,
+            "size": 4571225,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_downloadres_new.kb",
-            "hash": "257c420fe7a0d3c8cf8ec23e14a240e3",
-            "crc": 1825702957,
-            "size": 2198933,
+            "hash": "d6f3ffdf699b12bfb7004febb0550f79",
+            "crc": 2563412723,
+            "size": 2199594,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_exchangestore.kb",
-            "hash": "54774fd51bcc564abc88c7414bce0233",
-            "crc": 3219331319,
-            "size": 5456479,
+            "hash": "39e298999dcfde0edcab7db7778f5baa",
+            "crc": 3815244322,
+            "size": 5449522,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_exitcheck.kb",
-            "hash": "deb3262f55c070428727f43cca29c741",
-            "crc": 1301642470,
-            "size": 4983791,
+            "hash": "c649dfac19ba0891bd1e5014a64c089e",
+            "crc": 3433641651,
+            "size": 4980068,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_hall.kb",
-            "hash": "6ff52a5091998b548d32abd79e811ce8",
-            "crc": 1108978756,
-            "size": 18690373,
+            "hash": "455d3aa62f61d25f0a5777300f24072d",
+            "crc": 4217851149,
+            "size": 18698335,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_jubaopen.kb",
-            "hash": "0c454c341ee1aca369d3e2d5a534aa6f",
-            "crc": 3625582329,
-            "size": 6775839,
+            "hash": "b29a16af10ad2b203aa1be33e20da677",
+            "crc": 3914499684,
+            "size": 6776876,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_kefu_new.kb",
-            "hash": "b33565f0a64d98ec56af2cdab978725a",
-            "crc": 2462373847,
-            "size": 3944843,
+            "hash": "20c466ce96f306a301cb0f1796abb8db",
+            "crc": 630839655,
+            "size": 3945710,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_loading.kb",
-            "hash": "0ffce0a24ea5c5dbcaf195e152d7acca",
-            "crc": 2774934272,
-            "size": 1316864,
+            "hash": "a13addb97d02477dfe5d9e0e3c359672",
+            "crc": 141991839,
+            "size": 1315728,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_login.kb",
-            "hash": "2e50a9cc3e3df2e0dfd3f54e228f037f",
-            "crc": 730530569,
-            "size": 18227542,
+            "hash": "ea6541dc05104cec32d8e12f86094282",
+            "crc": 2683401685,
+            "size": 18227648,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_mail_new.kb",
-            "hash": "887916b64ebdbb923805b73f14d8a0d0",
-            "crc": 3574567357,
-            "size": 10419676,
+            "hash": "a2ddb40d218002a558f388f82f7f82d6",
+            "crc": 851980826,
+            "size": 10421807,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_mailitem_new.kb",
-            "hash": "dadeee0470aa6d71743c7cc62bec5e1b",
-            "crc": 690545083,
-            "size": 4731465,
+            "hash": "20d4726f73ef8839e6e47d008cd65db1",
+            "crc": 178867578,
+            "size": 4734357,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_notice.kb",
-            "hash": "ccd0cba2c568df61aebb566ef127e2b9",
-            "crc": 2465344303,
-            "size": 6026452,
+            "hash": "3da9272dabf74b7d3cf204b3ecce14b3",
+            "crc": 4053545427,
+            "size": 6028873,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_rank.kb",
-            "hash": "029993344ae388d91c12e621e526ea13",
-            "crc": 189867016,
-            "size": 3800934,
+            "hash": "a321b24098b38f7f94c56dc9c92fcacf",
+            "crc": 3464957680,
+            "size": 3800960,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_reawordtips.kb",
-            "hash": "bf3cd673d1e82759bab76da1e89daae8",
-            "crc": 407233669,
-            "size": 5052987,
+            "hash": "7bed8e310676bbe32663141b7c2bb600",
+            "crc": 1026420385,
+            "size": 5049608,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_register.kb",
-            "hash": "d095c60017d78b646a56e18d71f9e7d7",
-            "crc": 3162398470,
-            "size": 9765751,
+            "hash": "d2d2b0731562123036428ed271ad07d2",
+            "crc": 3552360785,
+            "size": 9764704,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_safebox_new.kb",
-            "hash": "2ff1239af7f1c46e450eb06e04b1f35d",
-            "crc": 375178041,
-            "size": 6227104,
+            "hash": "20c2f37e8a7aa1f26b61c1ca4f40a26a",
+            "crc": 1513746679,
+            "size": 6230408,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_setting_new.kb",
-            "hash": "08face0e0ae550d993f49b72adb7b931",
-            "crc": 2856151246,
-            "size": 4168081,
+            "hash": "0cc1b498d8c80f4502c96973e1ed6aa9",
+            "crc": 3559353669,
+            "size": 4167902,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_shop.kb",
-            "hash": "8d0ee87ddac9cbe2737111a697962a8d",
-            "crc": 1845355847,
-            "size": 14168610,
+            "hash": "fa25eeb91f761ee534f0199ab228f5e9",
+            "crc": 60894446,
+            "size": 14166144,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_swhz_new.kb",
-            "hash": "9f6888a5e6940971940f02146e38e9ad",
-            "crc": 2297561131,
-            "size": 4488351,
+            "hash": "0eda4828a6196380bbe1cb9ba5caf95b",
+            "crc": 3246372441,
+            "size": 4489364,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_userinfo_new.kb",
-            "hash": "ade9e25e7aa95ca1e465c06123973fe3",
-            "crc": 3275728121,
-            "size": 15981414,
+            "hash": "08a17f00a457ca9d9287d6108cef9a60",
+            "crc": 409689951,
+            "size": 15979952,
             "dependencies": []
         },
         {
             "name": "gamehall/assets^legend^gamehall^asset^gameres^prefabs^ui^ui_zhezhao.kb",
-            "hash": "ff72acc3d084612f1cdc18462be54d2a",
-            "crc": 4126085025,
-            "size": 2175937,
+            "hash": "60180395ed52c94a5737cd0a202b6cc5",
+            "crc": 609143859,
+            "size": 2176214,
             "dependencies": []
         },
         {
@@ -13565,51 +13590,51 @@
         },
         {
             "name": "shzp/assets^legend^shzp^asset^gameres^prefabs^ui^ui_control.kb",
-            "hash": "8dca0e6374392265e9eca18409773010",
-            "crc": 383941307,
-            "size": 4874720,
+            "hash": "07e9f8f57ba3682a50a3c184afdd3b77",
+            "crc": 4265594316,
+            "size": 4872380,
             "dependencies": []
         },
         {
             "name": "shzp/assets^legend^shzp^asset^gameres^prefabs^ui^ui_gameallcontrol.kb",
-            "hash": "604f776e260e265d76a1ae27dccb800e",
-            "crc": 439259648,
-            "size": 5381352,
+            "hash": "ed0d24a6c890e51d7ecd2fdc70c5ec67",
+            "crc": 1109801156,
+            "size": 5378127,
             "dependencies": []
         },
         {
             "name": "shzp/assets^legend^shzp^asset^gameres^prefabs^ui^ui_shchooseroom.kb",
-            "hash": "7ae2a7d34a4c5a465c03ed79ccee32c9",
-            "crc": 684964124,
-            "size": 5018319,
+            "hash": "27e4e6f3a307fdd34361da137441caff",
+            "crc": 1110024962,
+            "size": 5016100,
             "dependencies": []
         },
         {
             "name": "shzp/assets^legend^shzp^asset^gameres^prefabs^ui^ui_shenhua.kb",
-            "hash": "012caf8c0eeeb737cba41bacb651e8a1",
-            "crc": 1011317106,
-            "size": 5452175,
+            "hash": "6db67622e8685a296dcd84ad690e4ca0",
+            "crc": 3047490106,
+            "size": 5452323,
             "dependencies": []
         },
         {
             "name": "shzp/assets^legend^shzp^asset^gameres^prefabs^ui^ui_shenhua_setting.kb",
-            "hash": "d6e43882463f1fa3c54ab171c6df8106",
-            "crc": 141326838,
-            "size": 4870167,
+            "hash": "8b0febf517d3c714cb45d1e597e17a13",
+            "crc": 3214484185,
+            "size": 4871089,
             "dependencies": []
         },
         {
             "name": "shzp/assets^legend^shzp^asset^gameres^prefabs^ui^ui_shrule.kb",
-            "hash": "d92971d657485ad37bc9cddcef4287d8",
-            "crc": 3953128909,
-            "size": 4873169,
+            "hash": "f9193daf649e4ba82fdb3d854733a246",
+            "crc": 4192817103,
+            "size": 4874914,
             "dependencies": []
         },
         {
             "name": "shzp/assets^legend^shzp^asset^gameres^prefabs^ui^ui_shwindow.kb",
-            "hash": "42d5ba74387b9b58ef855fc77ad564a9",
-            "crc": 492762571,
-            "size": 5381083,
+            "hash": "99844021eff6470741b91415bde83edf",
+            "crc": 45119664,
+            "size": 5383309,
             "dependencies": []
         }
     ]
