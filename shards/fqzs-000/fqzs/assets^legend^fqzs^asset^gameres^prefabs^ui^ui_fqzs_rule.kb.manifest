@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1293355087
+CRC: 442034116
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: bc71a50af525b5b77db1a63e2bdce807
+    Hash: 155d1ceb3c4a5b4fbc4d0e27cb4b7bdd
   TypeTreeHash:
     serializedVersion: 2
     Hash: 725450b43642f3302664e60f73f9498d
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: bc71a50af525b5b77db1a63e2bdce807
+    Hash: 155d1ceb3c4a5b4fbc4d0e27cb4b7bdd
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -39,6 +39,4 @@ SerializeReferenceClassIdentifiers:
   ClassName: UIRect/AnchorPoint
 Assets:
 - Assets/Legend/FQZS/Asset/GameRes/Prefabs/UI/UI_FQZS_Rule.prefab
-Dependencies:
-- /Users/wb/Documents/super-cloud/g/88Fish/BuildOutput/fqzs-2026-10-14/resources/u2022/JuXiangWan_IOS/fqzs-20261014/fqzs/assets^legend^fqzs^asset^gameres^dependencies^third^ngui^resources^shaders^unlit
-  - transparent colored legacy.kb
+Dependencies: []
