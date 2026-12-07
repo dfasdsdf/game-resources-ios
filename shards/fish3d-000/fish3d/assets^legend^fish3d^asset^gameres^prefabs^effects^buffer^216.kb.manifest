@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 3027496515
+CRC: 1989177771
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 2ef60de13814e53e8ccbb013b2b3e8fc
+    Hash: 1147b8b3e29580df30a533b317ef79b5
   TypeTreeHash:
     serializedVersion: 2
     Hash: b744fa8ec478e4f2717c9aeaaad7f061
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 2ef60de13814e53e8ccbb013b2b3e8fc
+    Hash: 1147b8b3e29580df30a533b317ef79b5
 HashAppended: 0
 ClassTypes:
 - Class: 1
