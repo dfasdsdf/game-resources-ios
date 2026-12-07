@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 4252956341
+CRC: 4012574269
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 1ae4fe0216a90557a959e9775135c0cc
+    Hash: f457c6293973c98223dff06b37c39827
   TypeTreeHash:
     serializedVersion: 2
-    Hash: 0e732e614b727795fbe121cd60cb2185
+    Hash: 074d8eedaf8855d124432dbfae630dd1
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 1ae4fe0216a90557a959e9775135c0cc
+    Hash: f457c6293973c98223dff06b37c39827
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -37,8 +37,6 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: ae942c9068183dc40a9d01f648273726, type: 3}
 - Class: 114
-  Script: {fileID: 11500000, guid: 4d0c51bb0b6e93049af5e88f93826e3b, type: 3}
-- Class: 114
   Script: {fileID: 11500000, guid: 6f632baf9f437294692818355c13055a, type: 3}
 - Class: 115
   Script: {instanceID: 0}
@@ -55,8 +53,6 @@ SerializeReferenceClassIdentifiers:
   ClassName: BMSymbol
 - AssemblyName: Assembly-CSharp
   ClassName: UIRect/AnchorPoint
-- AssemblyName: Assembly-CSharp
-  ClassName: UISpriteData
 Assets:
 - Assets/Legend/Fish3D/Asset/GameRes/Prefabs/Effects/UI/Anim_fishtotal_4.prefab
 Dependencies: []
